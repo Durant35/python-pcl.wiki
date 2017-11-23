@@ -1,0 +1,2 @@
++ Get Source: [PointCloudLibrary/pcl](https://github.com/PointCloudLibrary/pcl/releases)
++ [Compiling PCL from source on POSIX compliant systems](http://www.pointclouds.org/documentation/tutorials/compiling_pcl_posix.php)
